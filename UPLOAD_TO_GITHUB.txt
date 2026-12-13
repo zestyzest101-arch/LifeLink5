@@ -1,0 +1,28 @@
+LIFELINK — GITHUB UPLOAD PACK
+
+IMPORTANT: GitHub's web uploader does not extract ZIP files.
+Do NOT upload this ZIP as a repository file.
+
+UPLOAD TO YOUR EXISTING REPOSITORY:
+1. Download this ZIP.
+2. In Windows File Explorer, right-click it and choose "Extract All".
+3. Open the extracted folder.
+4. Select ALL items inside it (Ctrl+A), including the database, services,
+   tests, and .streamlit folders.
+5. Drag the selected items into your GitHub repository's
+   "Add file" -> "Upload files" page.
+6. Wait for GitHub to finish processing, then commit the upload.
+
+The folders must remain folders. Do not open them and upload only the
+.py files. The repository root should contain app.py and requirements.txt,
+plus the database/, services/, tests/, and .streamlit/ folders.
+
+For Streamlit Community Cloud, the main file path should be:
+app.py
+
+Do not upload a lifelink.db database file. Keep any existing database
+backup private and outside the public GitHub repository.
+
+This archive intentionally contains no database file and does not
+overwrite existing user data. Back up existing data before replacing
+application files.
